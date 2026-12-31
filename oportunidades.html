@@ -1,24 +1,27 @@
 
 <!DOCTYPE html>
 <html lang="pt-BR">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Oportunidades | Grêmio São Judas</title>
 
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;600;700&family=Parisienne&display=swap" rel="stylesheet">
+
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/oportunidades.css">
+
     <script src="js/script.js" defer></script>
+    <script src="js/oportunidades.js" defer></script>
 </head>
 
-<body>
+<body class="agenda">
 
-    <!-- CABEÇALHO -->
-    <header>
-        <div class="logo">
-            <h2>GRÊMIO <span>SÃO JUDAS</span></h2>
-        </div>
+    <header class="topo-agenda">
+        <a href="index.html" class="logo">
+            GRÊMIO <span>SÃO JUDAS</span>
+        </a>
 
         <nav>
             <a href="index.html">Início</a>
@@ -26,125 +29,252 @@
             <a href="sobre.html">Sobre nós</a>
 
             <button id="theme-toggle" class="theme-toggle">
-             ☾ Modo escuro
+                ☾ Modo escuro
             </button>
         </nav>
     </header>
 
+    <main class="pagina">
 
-    <!-- APRESENTAÇÃO DA SEÇÃO -->
-    <main>
+        <section class="introducao">
 
-        <section class="hero">
-            <div class="hero-content">
+            <div class="introducao-texto">
+                <p class="olho">Agenda cultural e acadêmica</p>
 
-                <p class="tag">EXPLORE NOVAS POSSIBILIDADES</p>
+                <h1>O mundo está cheio de <em>possibilidades.</em></h1>
 
-                <h1>O mundo está cheio de oportunidades.</h1>
-
-                <p>
-                    Descubra cursos gratuitos, olimpíadas acadêmicas,
-                    concursos, bolsas de estudo e experiências para
-                    ampliar seus horizontes.
+                <p class="descricao">
+                    Olimpíadas, cursos, concursos, bolsas e eventos:
+                    encontre oportunidades para aprender, participar
+                    e descobrir novos caminhos.
                 </p>
 
-            </div>
-        </section>
-
-
-        <!-- CATEGORIAS -->
-        <section class="portal">
-
-            <div class="section-title">
-                <p>ENCONTRE SEU CAMINHO</p>
-                <h2>Explore por categoria</h2>
+                <a href="#lista-oportunidades" class="link-explorar">
+                    EXPLORAR OPORTUNIDADES <span>↓</span>
+                </a>
             </div>
 
-            <div class="portal-grid">
-
-                <a href="#cursos" class="portal-card">
-                    <h3>Cursos gratuitos</h3>
-                    <p>Aprenda novas habilidades e explore diferentes áreas.</p>
-                </a>
-
-                <a href="#olimpiadas" class="portal-card">
-                    <h3>Olimpíadas</h3>
-                    <p>Competições acadêmicas e desafios de conhecimento.</p>
-                </a>
-
-                <a href="#concursos" class="portal-card">
-                    <h3>Concursos</h3>
-                    <p>Participe de desafios culturais, científicos e criativos.</p>
-                </a>
-
-                <a href="#bolsas" class="portal-card">
-                    <h3>Bolsas de estudo</h3>
-                    <p>Oportunidades de formação e intercâmbio.</p>
-                </a>
-
-                <a href="#eventos" class="portal-card">
-                    <h3>Eventos</h3>
-                    <p>Encontros, palestras, feiras e experiências.</p>
-                </a>
-
-                <a href="#projetos" class="portal-card">
-                    <h3>Projetos</h3>
-                    <p>Iniciativas estudantis e oportunidades de participação.</p>
-                </a>
-
+            <div class="selo-introducao">
+                <span class="selo-estrela">✳</span>
+                <span class="selo-pequeno">UM MUNDO DE</span>
+                <strong>novas<br>ideias</strong>
+                <span class="selo-pequeno">COMEÇA AQUI</span>
             </div>
 
         </section>
 
+        <section class="lista-area" id="lista-oportunidades">
 
-        <!-- LISTAGEM DE OPORTUNIDADES -->
+            <div class="titulo-secao">
+                <div>
+                    <p class="olho">Descubra, participe, experimente</p>
+                    <h2>Oportunidades</h2>
 
-        <section id="cursos" class="about">
-            <p>CATEGORIA 01</p>
-            <h2>Cursos gratuitos</h2>
-            <p>Espaço para divulgar cursos, plataformas de aprendizagem e formações gratuitas.</p>
+                    <p class="texto-secao">
+                        Selecionamos possibilidades para você explorar
+                        dentro e fora da escola.
+                    </p>
+                </div>
+
+                <span class="numero-decorativo">01</span>
+            </div>
+
+            <div class="filtros">
+
+                <button type="button" data-cat="todas" aria-pressed="true">
+                    Todas
+                </button>
+
+                <button type="button" data-cat="olimpiadas" aria-pressed="false">
+                    Olimpíadas
+                </button>
+
+                <button type="button" data-cat="cursos" aria-pressed="false">
+                    Cursos
+                </button>
+
+                <button type="button" data-cat="concursos" aria-pressed="false">
+                    Concursos
+                </button>
+
+                <button type="button" data-cat="bolsas" aria-pressed="false">
+                    Bolsas
+                </button>
+
+                <button type="button" data-cat="eventos" aria-pressed="false">
+                    Eventos
+                </button>
+
+                <button type="button" data-cat="projetos" aria-pressed="false">
+                    Projetos
+                </button>
+
+            </div>
+
+            <div class="lista-legenda">
+                <span>OPORTUNIDADES DISPONÍVEIS</span>
+                <span>EXPLORE AS POSSIBILIDADES ↓</span>
+            </div>
+
+            <div id="aviso-data" class="aviso-data" aria-live="polite"></div>
+
+            <div id="lista" aria-live="polite"></div>
+
         </section>
 
-        <section id="olimpiadas" class="about">
-            <p>CATEGORIA 02</p>
-            <h2>Olimpíadas acadêmicas</h2>
-            <p>Espaço para divulgar competições de matemática, ciências, tecnologia, linguagens e outras áreas.</p>
+        <section class="calendario-area">
+
+            <div class="titulo-secao calendario-titulo">
+                <div>
+                    <p class="olho">Não perca os prazos</p>
+                    <h2>Organize suas datas.</h2>
+
+                    <p class="texto-secao">
+                        Consulte o calendário para acompanhar inscrições,
+                        eventos e outras datas importantes.
+                    </p>
+                </div>
+
+                <span class="numero-decorativo">02</span>
+            </div>
+
+            <div class="calendario-layout">
+
+                <div class="calendario">
+
+                    <div class="calendario-cabecalho">
+                        <span class="mini-titulo">AGENDA DE PRAZOS</span>
+                        <span class="calendario-selo">GSJ</span>
+                    </div>
+
+
+                    <div class="mes">
+
+                        <button type="button" id="antes" aria-label="Mês anterior">
+                            ←
+                        </button>
+
+                        <strong id="nome-mes"></strong>
+
+                        <button type="button" id="depois" aria-label="Próximo mês">
+                            →
+                        </button>
+
+                    </div>
+
+
+                    <div class="grade" id="grade"></div>
+
+
+                    <div class="legenda-calendario">
+                        <span class="bolinha"></span>
+                        <span>Dia com prazo ou evento</span>
+                    </div>
+
+                    <p class="dica">
+                        Selecione um dia marcado para consultar
+                        a oportunidade correspondente.
+                    </p>
+
+                </div>
+
+                <div class="destaque-o" id="destaque" aria-live="polite">
+                </div>
+
+            </div>
+
         </section>
 
-        <section id="concursos" class="about">
-            <p>CATEGORIA 03</p>
-            <h2>Concursos</h2>
-            <p>Espaço para concursos de redação, fotografia, arte, inovação e muito mais.</p>
-        </section>
+        <section class="recomenda">
 
-        <section id="bolsas" class="about">
-            <p>CATEGORIA 04</p>
-            <h2>Bolsas de estudo</h2>
-            <p>Espaço para divulgar bolsas, programas de intercâmbio e oportunidades educacionais.</p>
-        </section>
+            <div class="recomenda-cabecalho">
 
-        <section id="eventos" class="about">
-            <p>CATEGORIA 05</p>
-            <h2>Eventos</h2>
-            <p>Espaço para divulgar feiras, palestras, encontros e atividades culturais.</p>
-        </section>
+                <div>
+                    <p class="frase">uma pequena seleção especial</p>
+                    <h2>O grêmio recomenda</h2>
 
-        <section id="projetos" class="about">
-            <p>CATEGORIA 06</p>
-            <h2>Projetos</h2>
-            <p>Espaço para divulgar projetos científicos, sociais, culturais e estudantis.</p>
+                    <p class="texto-secao">
+                        Plataformas e projetos que podem abrir
+                        novas portas para você.
+                    </p>
+                </div>
+
+                <span class="estrela-decorativa">✳</span>
+
+            </div>
+
+            <div class="trio">
+
+                <article class="recomendado">
+                    <span class="recomendado-numero">01 / OLIMPÍADAS</span>
+                    <h3>OBMEP</h3>
+
+                    <p>
+                        Olimpíada de matemática das escolas públicas
+                        e privadas.
+                    </p>
+
+                    <a href="https://www.obmep.org.br"
+                       target="_blank" rel="noopener">
+                        Conhecer ↗
+                    </a>
+                </article>
+
+                <article class="recomendado">
+                    <span class="recomendado-numero">02 / CIÊNCIAS</span>
+                    <h3>OBA</h3>
+
+                    <p>
+                        Olimpíada Brasileira de Astronomia
+                        e Astronáutica.
+                    </p>
+
+                    <a href="https://www.oba.org.br"
+                       target="_blank" rel="noopener">
+                        Conhecer ↗
+                    </a>
+                </article>
+
+                <article class="recomendado">
+                    <span class="recomendado-numero">03 / ESTUDOS</span>
+                    <h3>Khan Academy</h3>
+
+                    <p>
+                        Uma plataforma gratuita para revisar conteúdos
+                        e aprender no seu ritmo.
+                    </p>
+
+                    <a href="https://pt.khanacademy.org"
+                       target="_blank" rel="noopener">
+                        Conhecer ↗
+                    </a>
+                </article>
+
+            </div>
+
+            <div class="recomenda-final">
+                <span>✦</span>
+                <p>Conhecimento também é uma oportunidade.</p>
+                <span>✦</span>
+            </div>
+
         </section>
 
     </main>
 
+    <footer class="site-footer">
 
-    <!-- RODAPÉ -->
-    <footer>
-        <h3>GRÊMIO SÃO JUDAS</h3>
-        <p>Feito por estudantes, para estudantes.</p>
-        <p>Escola Sesc São Judas · Porto Alegre, RS</p>
+        <div class="footer-main">
+            <h2>GRÊMIO SÃO JUDAS</h2>
+            <p>Feito por estudantes, para estudantes.</p>
+        </div>
+
+        <div class="footer-bottom">
+            <span>Escola Sesc São Judas</span>
+            <span>Porto Alegre, RS</span>
+        </div>
+
     </footer>
 
 </body>
-
 </html>

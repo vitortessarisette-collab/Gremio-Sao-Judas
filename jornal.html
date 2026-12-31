@@ -1,24 +1,25 @@
 
 <!DOCTYPE html>
 <html lang="pt-BR">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>Jornal & Rádio | Grêmio São Judas</title>
 
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=DM+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/jornal.css">
+
     <script src="js/script.js" defer></script>
 </head>
 
-<body>
+<body class="jornal">
 
-    <!-- CABEÇALHO -->
-    <header>
-        <div class="logo">
-            <h2>GRÊMIO <span>SÃO JUDAS</span></h2>
-        </div>
+    <header class="site-header">
+        <a href="index.html" class="logo">
+            GRÊMIO <span>SÃO JUDAS</span>
+        </a>
 
         <nav>
             <a href="index.html">Início</a>
@@ -26,140 +27,146 @@
             <a href="sobre.html">Sobre nós</a>
 
             <button id="theme-toggle" class="theme-toggle">
-             ☾ Modo escuro
+                ☾ Modo escuro
             </button>
         </nav>
     </header>
 
+    <div class="folha-jornal">
 
-    <main>
+        <main>
 
-        <!-- APRESENTAÇÃO -->
-        <section class="hero">
-            <div class="hero-content">
+            <section class="capa">
 
-                <p class="tag">COMUNICAÇÃO ESTUDANTIL</p>
+                <div class="linha-olho">
+                    <p class="olho">Jornal &amp; rádio estudantil</p>
+                </div>
 
-                <h1>As histórias da nossa escola.</h1>
+                <img class="ramo" src="imagens/jornal-ramo.png" alt="">
+
+                <h1>
+                    <span>Onde a</span>
+                    <span>nossa</span>
+                    <span>voz</span>
+                    <span>floresce</span>
+                </h1>
+
+                <img class="recorte" src="imagens/jornal-recorte.png" alt="">
+
+                <a href="#edicao" class="oval">Ver edição →</a>
+
+            </section>
+
+            <section class="chamada" id="edicao">
+
+                <h2>O arquivo<br>vivo</h2>
 
                 <p>
-                    Notícias, entrevistas, opiniões e produções feitas
-                    pelos próprios estudantes. Um espaço para informar,
-                    compartilhar ideias e dar voz à comunidade escolar.
+                    Notícias, conversas e criações feitas por estudantes.
                 </p>
 
+            </section>
+
+            <div class="mosaico">
+
+                <a class="quadro-j grande" href="#noticias">
+                    <img src="imagens/jornal-destaque.jpg" alt="">
+                    <b>
+                        <span>Notícias</span>
+                        <span>→</span>
+                    </b>
+                </a>
+
+                <a class="quadro-j" href="#entrevistas">
+                    <img src="imagens/jornal-lua.jpg" alt="">
+                    <b>
+                        <span>Entrevistas</span>
+                        <span>→</span>
+                    </b>
+                </a>
+
+                <a class="quadro-j" href="#producoes">
+                    <img src="imagens/jornal-producoes.jpg" alt="">
+                    <b>
+                        <span>Produções</span>
+                        <span>→</span>
+                    </b>
+                </a>
+
+                <a class="quadro-j larga" href="#radio">
+                    <img src="imagens/jornal-nuvens.jpg" alt="">
+                    <b>
+                        <span>Rádio estudantil</span>
+                        <span>→</span>
+                    </b>
+                </a>
+
             </div>
-        </section>
+
+            <article class="materia" id="noticias">
+                <h3>Notícias da escola</h3>
+
+                <p>
+                    Em breve: os acontecimentos, projetos e novidades
+                    da nossa comunidade escolar.
+                </p>
+
+                <a href="#edicao">FECHAR ×</a>
+            </article>
 
 
-        <!-- NAVEGAÇÃO -->
-        <section class="portal">
+            <article class="materia" id="entrevistas">
+                <h3>Entrevistas</h3>
 
-            <div class="section-title">
-                <p>EXPLORE</p>
-                <h2>Jornal ou rádio?</h2>
-            </div>
+                <p>
+                    Em breve: conversas com alunos, professores,
+                    funcionários e convidados.
+                </p>
 
-            <div class="portal-grid">
-
-                <a href="#noticias" class="portal-card">
-                    <h3>Notícias</h3>
-                    <p>Fique por dentro do que acontece na escola.</p>
-                </a>
-
-                <a href="#entrevistas" class="portal-card">
-                    <h3>Entrevistas</h3>
-                    <p>Conversas com estudantes, professores e convidados.</p>
-                </a>
-
-                <a href="#producoes" class="portal-card">
-                    <h3>Produções dos alunos</h3>
-                    <p>Poemas, histórias, crônicas e textos autorais.</p>
-                </a>
-
-                <a href="#radio" class="portal-card">
-                    <h3>Rádio estudantil</h3>
-                    <p>Programas, músicas, conversas e novidades.</p>
-                </a>
-
-            </div>
-
-        </section>
+                <a href="#edicao">FECHAR ×</a>
+            </article>
 
 
-        <!-- NOTÍCIAS -->
-        <section id="noticias" class="about">
+            <article class="materia" id="producoes">
+                <h3>Produções dos alunos</h3>
 
-            <p>01 / JORNAL</p>
+                <p>
+                    Em breve: poemas, contos, crônicas e ilustrações.
+                    Quer publicar o seu trabalho? Fale com o Grêmio.
+                </p>
 
-            <h2>Notícias da escola</h2>
-
-            <p>
-                Um espaço para publicar notícias, acontecimentos,
-                projetos e novidades da comunidade escolar.
-            </p>
-
-        </section>
+                <a href="#edicao">FECHAR ×</a>
+            </article>
 
 
-        <!-- ENTREVISTAS -->
-        <section id="entrevistas" class="about">
+            <article class="materia" id="radio">
+                <h3>Rádio estudantil</h3>
 
-            <p>02 / CONVERSAS</p>
+                <p>
+                    Em breve: programas, músicas escolhidas pelos alunos,
+                    entrevistas e comunicados.
+                </p>
 
-            <h2>Entrevistas</h2>
+                <a href="#edicao">FECHAR ×</a>
+            </article>
 
-            <p>
-                Conheça diferentes perspectivas por meio de entrevistas
-                com alunos, professores, funcionários e convidados.
-            </p>
+        </main>
 
-        </section>
+    </div>
 
+    <footer class="site-footer">
 
-        <!-- PRODUÇÕES -->
-        <section id="producoes" class="about">
+        <div class="footer-main">
+            <h2>GRÊMIO SÃO JUDAS</h2>
+            <p>Feito por estudantes, para estudantes.</p>
+        </div>
 
-            <p>03 / CRIATIVIDADE</p>
-
-            <h2>Produções dos alunos</h2>
-
-            <p>
-                Um espaço para compartilhar poemas, contos, crônicas,
-                ilustrações e outras criações dos estudantes.
-            </p>
-
-        </section>
-
-
-        <!-- RÁDIO -->
-        <section id="radio" class="about">
-
-            <p>04 / RÁDIO</p>
-
-            <h2>Rádio estudantil</h2>
-
-            <p>
-                Programas descontraídos, músicas escolhidas pelos alunos,
-                entrevistas, curiosidades e comunicados da escola.
-            </p>
-
-        </section>
-
-    </main>
-
-
-    <!-- RODAPÉ -->
-    <footer>
-
-        <h3>GRÊMIO SÃO JUDAS</h3>
-
-        <p>Feito por estudantes, para estudantes.</p>
-
-        <p>Escola Sesc São Judas · Porto Alegre, RS</p>
+        <div class="footer-bottom">
+            <span>Escola Sesc São Judas</span>
+            <span>Porto Alegre, RS</span>
+        </div>
 
     </footer>
 
 </body>
-
 </html>

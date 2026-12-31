@@ -1,0 +1,369 @@
+
+body.jornal {
+    --moldura: #14264B;
+    --papel: #F3ECDB;
+    --tinta: #14264B;
+    --suave: #4F5A6C;
+    --ouro: #C5A15A;
+}
+
+body.jornal.dark-mode {
+    --moldura: #080D18;
+    --papel: #17223A;
+    --tinta: #F3EDDF;
+    --suave: #C0C9D6;
+    --ouro: #C5A15A;
+}
+
+.folha-jornal {
+    max-width: 1000px;
+    margin: 35px auto;
+    padding: 0 clamp(18px, 5vw, 60px) 30px;
+
+    background-color: var(--papel);
+    background-image: radial-gradient(
+        rgba(120, 95, 50, .10) 1px,
+        transparent 1.5px
+    );
+    background-size: 7px 7px;
+
+    color: var(--tinta);
+    box-shadow: 0 15px 45px rgba(0, 0, 0, .25);
+
+    transition: background-color .3s, color .3s;
+}
+
+body.jornal.dark-mode .folha-jornal {
+    background-image: radial-gradient(
+        rgba(220, 225, 240, .045) 1px,
+        transparent 1.5px
+    );
+
+    box-shadow: 0 15px 45px rgba(0, 0, 0, .4);
+}
+
+.jornal h1,
+.jornal h2,
+.jornal h3 {
+    font-family: "Cormorant Garamond", Georgia, serif;
+}
+
+.capa {
+    position: relative;
+    display: block;
+    padding: 25px 0 40px;
+    min-height: 690px;
+}
+
+.linha-olho {
+    display: flex;
+    align-items: flex-end;
+    gap: 12px;
+    position: relative;
+    z-index: 2;
+}
+
+.linha-olho::after {
+    content: "";
+    order: 1;
+    width: 165px;
+    height: 95px;
+
+    background: url("../imagens/jornal-nuvens.jpg") center / cover;
+}
+
+.linha-olho::before {
+    content: "";
+    order: 0;
+}
+
+.olho {
+    border-bottom: 1px solid var(--ouro);
+    padding-bottom: 6px;
+
+    font-size: 10px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.jornal .capa h1 {
+    position: relative;
+    z-index: 2;
+
+    font-size: clamp(48px, 8vw, 84px);
+    font-weight: 700;
+    line-height: .86;
+
+    text-transform: uppercase;
+    margin: 14px 0 0;
+
+    pointer-events: none;
+}
+
+.capa h1 span {
+    display: block;
+}
+
+.capa h1 span:nth-child(2) {
+    padding-left: .9em;
+}
+
+.capa h1 span:nth-child(3) {
+    padding-left: 1.5em;
+}
+
+.capa h1 span:nth-child(4) {
+    padding-left: 1.8em;
+}
+
+.ramo {
+    position: absolute;
+    right: -10px;
+    top: 0;
+
+    width: 38%;
+    max-width: 390px;
+}
+
+.recorte {
+    position: absolute;
+    left: -35px;
+    bottom: 25px;
+
+    width: 29%;
+    max-width: 250px;
+}
+
+.capa .oval {
+    position: relative;
+    z-index: 2;
+
+    display: inline-block;
+    margin: 40px 0 0 34%;
+    padding: 16px 36px;
+
+    border: 1px solid var(--tinta);
+    border-radius: 50%;
+
+    color: var(--tinta);
+    font-size: 11px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+
+    transition: .25s;
+}
+
+.capa .oval:hover {
+    background: var(--ouro);
+    color: #14264B;
+}
+
+.chamada {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    align-items: center;
+
+    padding: 25px 0;
+
+    border-top: 1px solid var(--ouro);
+}
+
+.jornal .chamada h2 {
+    font-size: clamp(36px, 5vw, 54px);
+    line-height: .95;
+    text-transform: uppercase;
+}
+
+.chamada p {
+    border-left: 1px solid var(--ouro);
+    padding-left: 25px;
+
+    font: italic 21px/1.4 "Cormorant Garamond", Georgia, serif;
+}
+
+.mosaico {
+    display: grid;
+
+    grid-template-columns: 1.9fr 1fr;
+    grid-template-rows: auto auto;
+
+    gap: 18px;
+}
+
+.quadro-j {
+    display: flex;
+    flex-direction: column;
+
+    border: 1px solid var(--ouro);
+    padding: 7px;
+
+    color: var(--tinta);
+    transition: .25s;
+}
+
+.quadro-j:hover {
+    transform: translateY(-4px);
+}
+
+.quadro-j img {
+    width: 100%;
+    flex: 1;
+
+    min-height: 150px;
+    height: 0;
+
+    object-fit: cover;
+    display: block;
+}
+
+.quadro-j b {
+    display: flex;
+    justify-content: space-between;
+
+    padding: 11px 6px 4px;
+
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.grande {
+    grid-row: span 2;
+}
+
+.grande img {
+    min-height: 430px;
+}
+
+.larga {
+    grid-column: span 2;
+}
+
+.larga img {
+    flex: none;
+    height: 170px;
+    min-height: 0;
+}
+
+.materia {
+    display: none;
+
+    margin-top: 30px;
+    padding: 30px;
+
+    border: 3px double var(--ouro);
+    scroll-margin-top: 20px;
+}
+
+.materia:target {
+    display: block;
+}
+
+.materia h3 {
+    font-size: 34px;
+    margin-bottom: 10px;
+}
+
+.materia p {
+    max-width: 620px;
+
+    font-size: 14px;
+    line-height: 1.9;
+
+    color: var(--suave);
+}
+
+.materia a {
+    display: inline-block;
+    margin-top: 18px;
+
+    font-size: 11px;
+    letter-spacing: 2px;
+
+    border-bottom: 1px solid var(--ouro);
+    color: var(--tinta);
+}
+
+@media (max-width: 700px) {
+
+    .folha-jornal {
+        margin: 20px auto;
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .capa {
+        min-height: 0;
+    }
+
+    .linha-olho::after {
+        width: 90px;
+        height: 60px;
+    }
+
+    .jornal .capa h1 {
+        font-size: 12vw;
+    }
+
+    .capa h1 span:nth-child(3) {
+        padding-left: .4em;
+    }
+
+    .capa h1 span:nth-child(4) {
+        padding-left: 1.2em;
+    }
+
+    .ramo {
+        position: relative;
+        display: block;
+
+        width: 65%;
+        margin: -30px 0 0 auto;
+        right: 0;
+    }
+
+    .recorte {
+        display: none;
+    }
+
+    .capa .oval {
+        margin: 10px 0 0;
+    }
+
+    .chamada {
+        grid-template-columns: 1fr;
+    }
+
+    .chamada p {
+        border: 0;
+        padding: 0;
+    }
+
+    .mosaico {
+        grid-template-columns: 1fr;
+    }
+
+    .grande,
+    .larga {
+        grid-row: auto;
+        grid-column: auto;
+    }
+
+    .grande img {
+        min-height: 300px;
+        height: 300px;
+        flex: none;
+    }
+
+    .quadro-j img {
+        flex: none;
+        height: 180px;
+    }
+
+    .larga img {
+        height: 180px;
+    }
+
+}

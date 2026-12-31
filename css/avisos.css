@@ -1,0 +1,480 @@
+
+body.avisos {
+    --fundo: #F5F0E5;
+    --texto: #14264B;
+    --papel: #FBF8F1;
+    --suave: #667184;
+    --linha: #D8CFBD;
+    --ouro: #C5A15A;
+    --azul-claro: #D8DFE8;
+    --rosa: #E9BFC7;
+
+    background-color: var(--fundo);
+
+    background-image:
+        linear-gradient(rgba(20,38,75,.07) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(20,38,75,.07) 1px, transparent 1px);
+
+    background-size: 26px 26px;
+
+    color: var(--texto);
+}
+
+body.avisos.dark-mode {
+    --fundo: #101827;
+    --texto: #F5F0E5;
+    --papel: #1B2940;
+    --suave: #BCC7D7;
+    --linha: #34445F;
+    --ouro: #C5A15A;
+    --azul-claro: #263B55;
+    --rosa: #573C50;
+
+    background-color: var(--fundo);
+
+    background-image:
+        linear-gradient(rgba(220,230,245,.05) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(220,230,245,.05) 1px, transparent 1px);
+}
+
+.avisos h1,
+.avisos main h2 {
+    font-family: "Cormorant Garamond", Georgia, serif;
+}
+
+.cabecalho-avisos {
+    max-width: 1050px;
+    width: 92%;
+    margin: 35px auto 0;
+    padding: 35px 0 42px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+
+    border-bottom: 1px solid var(--ouro);
+}
+
+.sobretitulo {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    color: #A77E37;
+}
+
+.dark-mode .sobretitulo {
+    color: #D8B96F;
+}
+
+.titulo-avisos h1 {
+    margin-top: 15px;
+
+    font-size: clamp(54px, 8vw, 90px);
+    line-height: .85;
+    font-weight: 500;
+}
+
+.titulo-avisos h1 em {
+    display: block;
+    padding-left: .8em;
+
+    color: #A77E37;
+    font-weight: 500;
+}
+
+.dark-mode .titulo-avisos h1 em {
+    color: #D8B96F;
+}
+
+.descricao-avisos {
+    max-width: 420px;
+    margin-top: 24px;
+
+    color: var(--suave);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.selo-avisos {
+    width: 145px;
+    height: 145px;
+    flex-shrink: 0;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+
+    border: 1px solid var(--ouro);
+    outline: 1px dashed var(--ouro);
+    outline-offset: 6px;
+
+    border-radius: 50%;
+
+    transform: rotate(8deg);
+}
+
+.selo-avisos span {
+    font-size: 8px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.selo-avisos strong {
+    font: 700 42px/1 "Cormorant Garamond", Georgia, serif;
+}
+
+.area-avisos {
+    max-width: 1050px;
+    width: 92%;
+    margin: 45px auto 0;
+}
+
+.linha-editorial {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 20px;
+
+    padding-bottom: 18px;
+    border-bottom: 2px solid var(--texto);
+}
+
+.numero-secao {
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #A77E37;
+}
+
+.dark-mode .numero-secao {
+    color: #D8B96F;
+}
+
+.linha-editorial h2 {
+    margin-top: 5px;
+    font-size: 38px;
+    line-height: 1;
+}
+
+.legenda-secao {
+    font: 22px "Parisienne", cursive;
+    color: var(--suave);
+}
+
+.filtros {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 9px;
+
+    padding: 22px 0;
+}
+
+.filtros-titulo {
+    margin-right: 8px;
+
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: var(--suave);
+}
+
+.filtros button {
+    padding: 8px 15px;
+
+    border: 1px solid var(--linha);
+    border-radius: 2px;
+
+    background: var(--papel);
+    color: var(--texto);
+
+    font: 700 10px "DM Sans", sans-serif;
+    letter-spacing: 1px;
+
+    cursor: pointer;
+    transition: .2s;
+}
+
+.filtros button:hover {
+    border-color: var(--ouro);
+    transform: translateY(-2px);
+}
+
+.filtros button[aria-pressed="true"] {
+    background: var(--texto);
+    border-color: var(--texto);
+    color: var(--fundo);
+}
+
+.cartazes {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+
+    padding: 12px 0 25px;
+}
+
+.cartaz {
+    min-width: 0;
+    min-height: 255px;
+
+    display: flex;
+    flex-direction: column;
+
+    padding: 23px;
+
+    background: var(--papel);
+    color: var(--texto);
+
+    border: 1px solid var(--linha);
+    box-shadow: 4px 5px 0 rgba(20,38,75,.07);
+
+    transition: .2s;
+}
+
+.cartaz:hover {
+    transform: translateY(-4px);
+    box-shadow: 6px 9px 0 rgba(20,38,75,.10);
+}
+
+.cartaz.urgente {
+    grid-column: span 2;
+
+    background: #14264B;
+    color: #F5F0E5;
+
+    border: 2px solid var(--ouro);
+    box-shadow: 5px 6px 0 rgba(20,38,75,.15);
+}
+
+.dark-mode .cartaz.urgente {
+    background: #263C65;
+    color: #F5F0E5;
+}
+
+.cartaz.importante {
+    border-top: 7px solid var(--ouro);
+}
+
+.prioridade {
+    align-self: flex-start;
+
+    padding: 6px 10px;
+
+    background: var(--azul-claro);
+    color: #14264B;
+
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+.urgente .prioridade,
+.importante .prioridade {
+    background: var(--ouro);
+    color: #14264B;
+}
+
+.data {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    margin: 20px 0 16px;
+    padding-bottom: 14px;
+
+    border-bottom: 1px solid var(--ouro);
+}
+
+.data strong {
+    font: 700 58px/.9 "Cormorant Garamond", Georgia, serif;
+}
+
+.data span {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    line-height: 1.6;
+    text-transform: uppercase;
+}
+
+.urgente .data strong {
+    font-size: 76px;
+}
+
+.cartaz h2 {
+    margin-bottom: 10px;
+
+    font-size: 27px;
+    line-height: 1.1;
+}
+
+.avisos main .urgente h2 {
+    font-size: clamp(30px, 4vw, 43px);
+}
+
+.cartaz .texto {
+    font-size: 13px;
+    line-height: 1.8;
+    opacity: .85;
+}
+
+.cartaz .categoria {
+    margin-top: auto;
+    padding-top: 22px;
+
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+
+    opacity: .7;
+}
+
+.dark-mode .cartaz {
+    background: var(--papel);
+    color: var(--texto);
+    border-color: var(--linha);
+}
+
+.dark-mode .cartaz.importante {
+    border-top-color: var(--ouro);
+}
+
+.vazio {
+    padding: 35px 20px;
+
+    border: 1px dashed var(--linha);
+
+    text-align: center;
+    color: var(--suave);
+
+    font-size: 13px;
+}
+
+.nota-avisos {
+    max-width: 1050px;
+    width: 92%;
+
+    margin: 20px auto 55px;
+    padding: 20px 25px;
+
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    border-top: 1px solid var(--linha);
+    border-bottom: 1px solid var(--linha);
+}
+
+.nota-estrela {
+    color: var(--ouro);
+    font-size: 28px;
+}
+
+.nota-avisos p {
+    font-size: 11px;
+    line-height: 1.8;
+    color: var(--suave);
+}
+
+.nota-avisos strong {
+    color: var(--texto);
+}
+
+.avisos .site-footer {
+    margin-top: 0;
+}
+
+@media (max-width: 760px) {
+
+    .cabecalho-avisos {
+        margin-top: 20px;
+    }
+
+    .selo-avisos {
+        width: 110px;
+        height: 110px;
+    }
+
+    .selo-avisos strong {
+        font-size: 32px;
+    }
+
+    .cartazes {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .cartaz.urgente {
+        grid-column: span 2;
+    }
+
+}
+
+
+@media (max-width: 520px) {
+
+    .cabecalho-avisos {
+        align-items: flex-start;
+        padding-top: 25px;
+    }
+
+    .selo-avisos {
+        width: 75px;
+        height: 75px;
+        outline-offset: 3px;
+    }
+
+    .selo-avisos span {
+        font-size: 6px;
+        letter-spacing: 1px;
+    }
+
+    .selo-avisos strong {
+        font-size: 24px;
+    }
+
+    .titulo-avisos h1 {
+        font-size: 55px;
+    }
+
+    .descricao-avisos {
+        font-size: 12px;
+    }
+
+    .linha-editorial {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .filtros {
+        gap: 7px;
+    }
+
+    .filtros-titulo {
+        width: 100%;
+        margin-bottom: 5px;
+    }
+
+    .cartazes {
+        grid-template-columns: 1fr;
+    }
+
+    .cartaz.urgente {
+        grid-column: auto;
+    }
+
+    .cartaz {
+        min-height: 220px;
+    }
+
+    .nota-avisos {
+        padding: 18px 12px;
+    }
+
+}

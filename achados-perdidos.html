@@ -5,18 +5,32 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Achados e Perdidos | Grêmio São Judas</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&family=Parisienne&display=swap" rel="stylesheet">
+
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/achados-perdidos.css">
+
     <script src="js/script.js" defer></script>
+    <script src="js/achados-perdidos.js" defer></script>
 </head>
 
-<body>
+<body class="achados">
 
-    <!-- CABEÇALHO -->
-    <header>
-        <div class="logo">
+    <div class="barra">
+        ENCONTROU ALGO? ENTREGUE À EQUIPE RESPONSÁVEL
+    </div>
+
+    <header class="site-header">
+
+        <a href="index.html" class="logo">
             GRÊMIO <span>SÃO JUDAS</span>
-        </div>
+        </a>
 
         <nav>
             <a href="index.html">Início</a>
@@ -24,94 +38,156 @@
             <a href="sobre.html">Sobre nós</a>
 
             <button id="theme-toggle" class="theme-toggle">
-             ☾ Modo escuro
+                ☾ Modo escuro
             </button>
         </nav>
+
     </header>
 
+    <main>
 
-    <!-- APRESENTAÇÃO -->
-    <section class="hero">
-        <span class="tag">ACHADOS E PERDIDOS</span>
+        <section class="vitrine">
 
-        <h1>Perdeu alguma coisa?</h1>
+            <div class="quadro" aria-hidden="true">
 
-        <p>
-            Confira os objetos encontrados na escola e veja se
-            algum deles está esperando por você.
+                <svg viewBox="0 0 100 100">
+                    <path d="M26 42q0-20 24-20t24 20v42q0 6-6 6H32q-6 0-6-6zM40 23v-6q0-7 10-7t10 7v6M36 62h28v18H36zM36 45h28"/>
+                </svg>
+            </div>
+
+            <div class="arco">
+
+                <p class="eyebrow">ACHADOS E PERDIDOS</p>
+
+                <h1>PERDEU</h1>
+
+                <span class="cursiva">alguma coisa?</span>
+
+                <a href="#procurar" class="botao-linha">
+                    PROCURAR
+                </a>
+
+            </div>
+
+            <div class="quadro" aria-hidden="true">
+
+                <svg viewBox="0 0 100 100">
+                    <path d="M41 10h18v12H41zM41 22q-9 6-9 18v44q0 6 6 6h24q6 0 6-6V40q0-12-9-18M32 50h36M32 70h36"/>
+                </svg>
+            </div>
+
+        </section>
+
+        <section class="titulo-faixa" id="procurar">
+
+            <p class="eyebrow">NOSSO ARQUIVO</p>
+
+            <h2>Objetos encontrados</h2>
+
+            <input
+                type="search"
+                id="busca"
+                class="busca"
+                placeholder="Busque por objeto ou local..."
+                aria-label="Buscar objeto ou local"
+            >
+
+            <div class="filtros">
+
+                <button type="button" data-cat="todos" aria-pressed="true">
+                    Todos
+                </button>
+
+                <button type="button" data-cat="roupas" aria-pressed="false">
+                    Roupas
+                </button>
+
+                <button type="button" data-cat="material" aria-pressed="false">
+                    Material escolar
+                </button>
+
+                <button type="button" data-cat="garrafas" aria-pressed="false">
+                    Garrafas e potes
+                </button>
+
+                <button type="button" data-cat="eletronicos" aria-pressed="false">
+                    Eletrônicos
+                </button>
+
+                <button type="button" data-cat="outros" aria-pressed="false">
+                    Outros
+                </button>
+
+            </div>
+
+            <p class="contagem" id="contagem" aria-live="polite"></p>
+
+        </section>
+
+        <section class="objetos" id="objetos">
+
+        </section>
+
+        <p class="vazio" id="vazio" hidden>
+            Nada por aqui. Tente outra palavra ou fale com a equipe responsável.
         </p>
-    </section>
 
+        <svg class="onda" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M0 20Q75 0 150 20T300 20T450 20T600 20T750 20T900 20T1050 20T1200 20V40H0Z"/>
+        </svg>
 
-    <!-- COMO FUNCIONA -->
-    <section class="portal">
-        <h2>Como funciona?</h2>
+        <section class="passos">
 
-        <div class="portal-grid">
+            <span class="cursiva">é seu?</span>
 
-            <div class="portal-card">
-                <h3>01. Consulte</h3>
-                <p>
-                    Confira os objetos cadastrados no catálogo
-                    e procure por algo que você tenha perdido.
-                </p>
+            <h2>Recupere</h2>
+
+            <ol>
+
+                <li>
+                    <strong>1. Procure</strong>
+                    Use a busca ou os filtros acima.
+                </li>
+
+                <li>
+                    <strong>2. Confira</strong>
+                    Veja a foto, o local e a data.
+                </li>
+
+                <li>
+                    <strong>3. Retire</strong>
+                    Fale com a equipe responsável e descreva o objeto.
+                </li>
+
+            </ol>
+
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+
+        <div class="footer-main">
+
+            <div>
+                <h2>GRÊMIO <span>SÃO JUDAS</span></h2>
+                <p>Feito por estudantes, para estudantes.</p>
             </div>
 
-            <div class="portal-card">
-                <h3>02. Identifique</h3>
-                <p>
-                    Veja a descrição, a foto e a data em que
-                    o objeto foi encontrado.
-                </p>
-            </div>
-
-            <div class="portal-card">
-                <h3>03. Recupere</h3>
-                <p>
-                    Se reconhecer seu objeto, procure a equipe
-                    responsável pelos achados e perdidos na escola.
-                </p>
-            </div>
+            <p class="footer-motto">
+                UMA NOVA GERAÇÃO.<br>
+                NOVAS IDEIAS.
+            </p>
 
         </div>
-    </section>
 
+        <div class="footer-bottom">
+            <span>ESCOLA SESC SÃO JUDAS · PORTO ALEGRE, RS</span>
+            <span>✦</span>
+            <span>GRÊMIO ESTUDANTIL</span>
+        </div>
 
-    <!-- OBJETOS ENCONTRADOS -->
-    <section class="about">
-        <h2>Objetos encontrados</h2>
-
-        <p>
-            Em breve, você poderá consultar aqui os objetos
-            encontrados na escola.
-        </p>
-
-        <p>
-            Cada publicação poderá incluir uma foto, descrição,
-            data e local onde o objeto foi encontrado.
-        </p>
-    </section>
-
-
-    <!-- AVISO -->
-    <section class="portal">
-        <h2>Encontrou alguma coisa?</h2>
-
-        <p>
-            Entregue o objeto à equipe responsável pelos
-            achados e perdidos da escola para que ele possa
-            ser cadastrado e devolvido ao dono.
-        </p>
-    </section>
-
-
-    <!-- RODAPÉ -->
-    <footer>
-        <h3>GRÊMIO SÃO JUDAS</h3>
-        <p>Feito por estudantes, para estudantes.</p>
-        <p>Escola Sesc São Judas · Porto Alegre, RS</p>
     </footer>
 
 </body>
-
 </html>

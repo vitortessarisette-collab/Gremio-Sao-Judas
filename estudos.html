@@ -8,17 +8,22 @@
 
     <title>Estudos | Grêmio São Judas</title>
 
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/estudos.css">
+
     <script src="js/script.js" defer></script>
+    <script src="js/estudos.js" defer></script>
 </head>
 
-<body>
+<body class="arquivo">
 
-    <!-- CABEÇALHO -->
-    <header>
-        <div class="logo">
-            <h2>GRÊMIO <span>SÃO JUDAS</span></h2>
-        </div>
+    <header class="site-header">
+
+        <a href="index.html" class="logo">
+            GRÊMIO <span>SÃO JUDAS</span>
+        </a>
 
         <nav>
             <a href="index.html">Início</a>
@@ -26,117 +31,299 @@
             <a href="sobre.html">Sobre nós</a>
 
             <button id="theme-toggle" class="theme-toggle">
-             ☾ Modo escuro
+                ☾ Modo escuro
             </button>
         </nav>
+
     </header>
 
 
     <main>
 
-        <!-- APRESENTAÇÃO -->
-        <section class="hero">
-            <div class="hero-content">
+        <section class="entrada">
 
-                <p class="tag">APRENDER É CONSTRUIR</p>
+            <p class="olho">Arquivo de estudos</p>
 
-                <h1>Seu espaço de estudos.</h1>
+            <h1>A biblioteca é nossa.</h1>
+
+            <p class="entrada-descricao">
+                Um espaço para compartilhar materiais, revisar conteúdos
+                e encontrar novas maneiras de aprender.
+            </p>
+
+        </section>
+
+
+        <div class="sala">
+
+            <section class="secao-disciplinas">
+
+                <div class="secao-cabecalho">
+
+                    <div>
+                        <p class="olho">Organize sua busca</p>
+
+                        <h2>Abra uma gaveta</h2>
+
+                        <p class="texto-apoio">
+                            Escolha uma disciplina para encontrar materiais relacionados.
+                        </p>
+                    </div>
+
+                    <span class="numero-secao">01</span>
+
+                </div>
+
+                <div class="gavetas">
+
+                    <button type="button" aria-pressed="false">
+                        <span>Matemática</span>
+                    </button>
+
+                    <button type="button" aria-pressed="false">
+                        <span>Português</span>
+                    </button>
+
+                    <button type="button" aria-pressed="false">
+                        <span>Física</span>
+                    </button>
+
+                    <button type="button" aria-pressed="false">
+                        <span>Química</span>
+                    </button>
+
+                    <button type="button" aria-pressed="false">
+                        <span>Biologia</span>
+                    </button>
+
+                    <button type="button" aria-pressed="false">
+                        <span>História</span>
+                    </button>
+
+                    <button type="button" aria-pressed="false">
+                        <span>Geografia</span>
+                    </button>
+
+                    <button type="button" aria-pressed="false">
+                        <span>Inglês</span>
+                    </button>
+
+                </div>
+
+                <div class="pesquisa-area">
+
+                    <label for="busca">
+                        PESQUISE NO ACERVO
+                    </label>
+
+                    <div class="pesquisa-campo">
+
+                        <span class="icone-busca">⌕</span>
+
+                        <input
+                            type="search"
+                            id="busca"
+                            placeholder="Ex.: funções, história, exercícios..."
+                            aria-label="Buscar materiais por assunto, disciplina ou tipo"
+                        >
+
+                        <button
+                            type="button"
+                            id="limpar-busca"
+                            aria-label="Limpar pesquisa"
+                        >
+                            ✕
+                        </button>
+
+                    </div>
+
+                    <p class="pesquisa-ajuda">
+                        Encontre materiais por assunto, disciplina ou tipo.
+                    </p>
+
+                </div>
+
+            </section>
+
+            <section class="secao-catalogo" id="catalogo">
+
+                <div class="secao-cabecalho">
+
+                    <div>
+                        <p class="olho">Explore o acervo</p>
+
+                        <h2>Materiais disponíveis</h2>
+
+                        <p class="texto-apoio">
+                            Resumos, exercícios, provas e videoaulas reunidos em um só lugar.
+                        </p>
+                    </div>
+
+                    <span class="numero-secao">02</span>
+
+                </div>
+
+                <div class="abas">
+
+                    <button type="button" data-tipo="todos" aria-pressed="true">
+                        Tudo
+                    </button>
+
+                    <button type="button" data-tipo="resumos" aria-pressed="false">
+                        Resumos
+                    </button>
+
+                    <button type="button" data-tipo="exercicios" aria-pressed="false">
+                        Exercícios
+                    </button>
+
+                    <button type="button" data-tipo="provas" aria-pressed="false">
+                        Provas anteriores
+                    </button>
+
+                    <button type="button" data-tipo="videoaulas" aria-pressed="false">
+                        Videoaulas
+                    </button>
+
+                </div>
+
+                <div class="resultado-cabecalho">
+
+                    <p id="contagem" aria-live="polite"></p>
+
+                    <span>ACERVO GSJ</span>
+
+                </div>
+
+                <div class="fichario" id="fichario"></div>
+
+            </section>
+
+            <section class="secao-estante">
+
+                <div class="secao-cabecalho">
+
+                    <div>
+                        <p class="olho">Na estante</p>
+
+                        <h2>Materiais recomendados</h2>
+
+                        <p class="texto-apoio">
+                            Alguns lugares interessantes para continuar aprendendo.
+                        </p>
+                    </div>
+
+                    <span class="numero-secao">03</span>
+
+                </div>
+
+
+                <div class="estante">
+
+                    <article class="lombada">
+
+                        <strong>Khan Academy</strong>
+
+                        <p>
+                            Aulas e exercícios por assunto.
+                            <br>
+
+                            <a href="https://pt.khanacademy.org" target="_blank" rel="noopener">
+                                Consultar ↗
+                            </a>
+                        </p>
+
+                    </article>
+
+                    <article class="lombada">
+
+                        <strong>SciELO</strong>
+
+                        <p>
+                            Artigos científicos para trabalhos.
+                            <br>
+
+                            <a href="https://www.scielo.br" target="_blank" rel="noopener">
+                                Consultar ↗
+                            </a>
+                        </p>
+
+                    </article>
+
+                    <article class="lombada">
+
+                        <strong>Domínio Público</strong>
+
+                        <p>
+                            Obras literárias para leitura.
+                            <br>
+
+                            <a href="http://www.dominiopublico.gov.br" target="_blank" rel="noopener">
+                                Consultar ↗
+                            </a>
+                        </p>
+
+                    </article>
+
+                    <article class="lombada">
+
+                        <strong>Provas do Enem</strong>
+
+                        <p>
+                            Edições anteriores no site do Inep.
+                            <br>
+
+                            <a href="https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos" target="_blank" rel="noopener">
+                                Consultar ↗
+                            </a>
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </section>
+
+            <section class="acervo">
+
+                <span class="carimbo">EM ORGANIZAÇÃO</span>
+
+                <h2>Acervo dos estudantes</h2>
 
                 <p>
-                    Encontre materiais, exercícios, provas anteriores
-                    e referências para ajudar na sua jornada acadêmica.
+                    Em breve, resumos e anotações enviados por alunos.
+                    Só publicaremos materiais com autorização de quem fez,
+                    revisados antes e sem dados pessoais.
                 </p>
 
-            </div>
-        </section>
+                <p>
+                    Provas e listas de professores só entram com a permissão deles.
+                </p>
 
+            </section>
 
-        <!-- CATEGORIAS -->
-        <section class="portal">
-
-            <div class="section-title">
-                <p>ORGANIZE SEUS ESTUDOS</p>
-                <h2>Explore os materiais</h2>
-            </div>
-
-            <div class="portal-grid">
-
-                <a href="#provas" class="portal-card">
-                    <h3>Provas anteriores</h3>
-                    <p>Consulte provas e avaliações de outros anos.</p>
-                </a>
-
-                <a href="#exercicios" class="portal-card">
-                    <h3>Exercícios</h3>
-                    <p>Pratique com listas e atividades por assunto.</p>
-                </a>
-
-                <a href="#resumos" class="portal-card">
-                    <h3>Resumos</h3>
-                    <p>Materiais produzidos e compartilhados pelos alunos.</p>
-                </a>
-
-                <a href="#referencias" class="portal-card">
-                    <h3>Referências</h3>
-                    <p>Bibliotecas digitais e fontes confiáveis de pesquisa.</p>
-                </a>
-
-            </div>
-
-        </section>
-
-
-        <!-- PROVAS -->
-        <section id="provas" class="about">
-            <p>01 / AVALIAÇÕES</p>
-            <h2>Provas anteriores</h2>
-            <p>
-                Um acervo de avaliações disponibilizadas pelos professores
-                e estudantes, organizado por disciplina e ano.
-            </p>
-        </section>
-
-
-        <!-- EXERCÍCIOS -->
-        <section id="exercicios" class="about">
-            <p>02 / PRÁTICA</p>
-            <h2>Listas de exercícios</h2>
-            <p>
-                Atividades e exercícios para praticar diferentes
-                conteúdos e aprofundar seus conhecimentos.
-            </p>
-        </section>
-
-
-        <!-- RESUMOS -->
-        <section id="resumos" class="about">
-            <p>03 / COMPARTILHAMENTO</p>
-            <h2>Resumos e anotações</h2>
-            <p>
-                Materiais de estudo compartilhados pelos próprios
-                estudantes para ajudar uns aos outros.
-            </p>
-        </section>
-
-
-        <!-- REFERÊNCIAS -->
-        <section id="referencias" class="about">
-            <p>04 / PESQUISA</p>
-            <h2>Referências de estudo</h2>
-            <p>
-                Bibliotecas digitais, plataformas educacionais,
-                artigos e fontes confiáveis para trabalhos escolares.
-            </p>
-        </section>
+        </div>
 
     </main>
 
+    <footer class="site-footer">
 
-    <!-- RODAPÉ -->
-    <footer>
-        <h3>GRÊMIO SÃO JUDAS</h3>
-        <p>Feito por estudantes, para estudantes.</p>
-        <p>Escola Sesc São Judas · Porto Alegre, RS</p>
+        <div class="footer-main">
+
+            <h2>GRÊMIO SÃO JUDAS</h2>
+
+            <p>Feito por estudantes, para estudantes.</p>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <span>Escola Sesc São Judas</span>
+
+            <span>Porto Alegre, RS</span>
+
+        </div>
+
     </footer>
 
 </body>

@@ -1,22 +1,26 @@
 
 <!DOCTYPE html>
 <html lang="pt-BR">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Ferramentas | Grêmio São Judas</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Parisienne&family=Cormorant+Garamond:wght@500;700&family=DM+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/ferramentas.css">
+
     <script src="js/script.js" defer></script>
 </head>
 
-<body>
+<body class="quadro-ideias">
 
-    <!-- CABEÇALHO -->
-    <header>
-        <div class="logo">
+    <header class="site-header">
+        <a href="index.html" class="logo">
             GRÊMIO <span>SÃO JUDAS</span>
-        </div>
+        </a>
 
         <nav>
             <a href="index.html">Início</a>
@@ -24,115 +28,214 @@
             <a href="sobre.html">Sobre nós</a>
 
             <button id="theme-toggle" class="theme-toggle">
-             ☾ Modo escuro
+                ☾ Modo escuro
             </button>
         </nav>
     </header>
 
 
-    <!-- APRESENTAÇÃO -->
-    <section class="hero">
-        <span class="tag">CAIXA DE FERRAMENTAS</span>
+    <main>
 
-        <h1>As ferramentas certas para tirar suas ideias do papel.</h1>
+        <div class="capa-f">
+            <div>
+                <p class="olho">CAIXA DE FERRAMENTAS</p>
 
-        <p>
-            Uma seleção de sites e recursos digitais que podem ajudar
-            nos estudos, na organização e na criação de projetos.
-        </p>
-    </section>
+                <h1>
+                    Ideias pedem
+                    <em>ferramentas.</em>
+                </h1>
+            </div>
 
+            <p class="frase">tire suas ideias do papel</p>
+        </div>
 
-    <!-- CATEGORIAS -->
-    <section class="portal">
-        <h2>Explore as ferramentas</h2>
+        <div class="fichas" id="quadro">
 
-        <div class="portal-grid">
+            <a class="ficha" href="#design">
+                <span class="etiqueta">FICHA 01</span>
+                <span class="selo-f" aria-hidden="true">✂️</span>
 
-            <a href="#design" class="portal-card">
-                <h3>Design e edição</h3>
-                <p>Crie cartazes, edite imagens e desenvolva projetos visuais.</p>
+                <strong>Design e edição</strong>
+                <small>Cartazes e imagens.</small>
+
+                <em>ABRIR FICHA →</em>
             </a>
 
-            <a href="#programacao" class="portal-card">
-                <h3>Programação</h3>
-                <p>Aprenda a programar e experimente novas tecnologias.</p>
+
+            <a class="ficha escura" href="#programacao">
+                <span class="etiqueta">FICHA 02</span>
+                <span class="selo-f" aria-hidden="true">💻</span>
+
+                <strong>Programação</strong>
+                <small>Aprenda e experimente.</small>
+
+                <em>ABRIR FICHA →</em>
             </a>
 
-            <a href="#organizacao" class="portal-card">
-                <h3>Organização e produtividade</h3>
-                <p>Organize tarefas, trabalhos e sua rotina de estudos.</p>
+
+            <a class="ficha azul" href="#organizacao">
+                <span class="etiqueta">FICHA 03</span>
+                <span class="selo-f" aria-hidden="true">📌</span>
+
+                <strong>Organização</strong>
+                <small>Tarefas e prazos.</small>
+
+                <em>ABRIR FICHA →</em>
             </a>
 
-            <a href="#pesquisa" class="portal-card">
-                <h3>Pesquisa e escrita</h3>
-                <p>Encontre fontes, pesquise assuntos e desenvolva textos.</p>
+
+            <a class="ficha pautada" href="#pesquisa">
+                <span class="etiqueta">FICHA 04</span>
+                <span class="selo-f" aria-hidden="true">🔎</span>
+
+                <strong>Pesquisa e escrita</strong>
+                <small>Fontes confiáveis.</small>
+
+                <em>ABRIR FICHA →</em>
             </a>
 
-            <a href="#apresentacoes" class="portal-card">
-                <h3>Apresentações</h3>
-                <p>Prepare apresentações para trabalhos e projetos escolares.</p>
+
+            <a class="ficha recortada" href="#apresentacoes">
+                <span class="etiqueta">FICHA 05</span>
+                <span class="selo-f" aria-hidden="true">📊</span>
+
+                <strong>Apresentações</strong>
+                <small>Slides para trabalhos.</small>
+
+                <em>ABRIR FICHA →</em>
             </a>
 
         </div>
-    </section>
 
+        <section class="folha-aberta" id="design">
 
-    <!-- DESIGN E EDIÇÃO -->
-    <section class="about" id="design">
-        <h2>Design e edição</h2>
-        <p>
-            Ferramentas para criar cartazes, editar imagens,
-            desenvolver identidades visuais e muito mais.
-        </p>
-    </section>
+            <h2>Design e edição</h2>
 
+            <ul>
+                <li>
+                    <a href="https://www.canva.com" target="_blank" rel="noopener">Canva</a>
+                    Cartazes e posts.
+                </li>
 
-    <!-- PROGRAMAÇÃO -->
-    <section class="about" id="programacao">
-        <h2>Programação</h2>
-        <p>
-            Plataformas para aprender programação, testar códigos
-            e desenvolver projetos.
-        </p>
-    </section>
+                <li>
+                    <a href="https://www.photopea.com" target="_blank" rel="noopener">Photopea</a>
+                    Edição de imagens no navegador.
+                </li>
+            </ul>
 
+            <a class="voltar" href="#quadro">← VOLTAR ÀS FICHAS</a>
 
-    <!-- ORGANIZAÇÃO -->
-    <section class="about" id="organizacao">
-        <h2>Organização e produtividade</h2>
-        <p>
-            Recursos para organizar tarefas, acompanhar prazos
-            e planejar atividades.
-        </p>
-    </section>
+        </section>
 
+        <section class="folha-aberta" id="programacao">
 
-    <!-- PESQUISA E ESCRITA -->
-    <section class="about" id="pesquisa">
-        <h2>Pesquisa e escrita</h2>
-        <p>
-            Sites e ferramentas para encontrar informações,
-            consultar referências e produzir textos.
-        </p>
-    </section>
+            <h2>Programação</h2>
 
+            <ul>
+                <li>
+                    <a href="https://scratch.mit.edu" target="_blank" rel="noopener">Scratch</a>
+                    Programação com blocos.
+                </li>
 
-    <!-- APRESENTAÇÕES -->
-    <section class="about" id="apresentacoes">
-        <h2>Apresentações</h2>
-        <p>
-            Recursos para montar slides, apresentar ideias
-            e compartilhar projetos.
-        </p>
-    </section>
+                <li>
+                    <a href="https://www.freecodecamp.org/portuguese/" target="_blank" rel="noopener">freeCodeCamp</a>
+                    Aulas práticas.
+                </li>
 
+                <li>
+                    <a href="https://code.visualstudio.com" target="_blank" rel="noopener">VS Code</a>
+                    Editor de código.
+                </li>
+            </ul>
 
-    <!-- RODAPÉ -->
-    <footer>
-        <h3>GRÊMIO SÃO JUDAS</h3>
-        <p>Feito por estudantes, para estudantes.</p>
-        <p>Escola Sesc São Judas · Porto Alegre, RS</p>
+            <a class="voltar" href="#quadro">← VOLTAR ÀS FICHAS</a>
+
+        </section>
+
+        <section class="folha-aberta" id="organizacao">
+
+            <h2>Organização</h2>
+
+            <ul>
+                <li>
+                    <a href="https://calendar.google.com" target="_blank" rel="noopener">Google Agenda</a>
+                    Provas e entregas com lembretes.
+                </li>
+
+                <li>
+                    <a href="https://trello.com" target="_blank" rel="noopener">Trello</a>
+                    Quadros de tarefas para grupos.
+                </li>
+
+                <li>
+                    <a href="https://www.notion.com" target="_blank" rel="noopener">Notion</a>
+                    Anotações e planejamento.
+                </li>
+            </ul>
+
+            <a class="voltar" href="#quadro">← VOLTAR ÀS FICHAS</a>
+
+        </section>
+
+        <section class="folha-aberta" id="pesquisa">
+
+            <h2>Pesquisa e escrita</h2>
+
+            <ul>
+                <li>
+                    <a href="https://scholar.google.com.br" target="_blank" rel="noopener">Google Acadêmico</a>
+                    Artigos e trabalhos científicos.
+                </li>
+
+                <li>
+                    <a href="https://www.scielo.br" target="_blank" rel="noopener">SciELO</a>
+                    Revistas científicas abertas.
+                </li>
+
+                <li>
+                    <a href="https://languagetool.org/pt-BR" target="_blank" rel="noopener">LanguageTool</a>
+                    Revisão de texto.
+                </li>
+            </ul>
+
+            <a class="voltar" href="#quadro">← VOLTAR ÀS FICHAS</a>
+
+        </section>
+
+        <section class="folha-aberta" id="apresentacoes">
+
+            <h2>Apresentações</h2>
+
+            <ul>
+                <li>
+                    <a href="https://slides.google.com" target="_blank" rel="noopener">Google Slides</a>
+                    Slides para fazer em grupo.
+                </li>
+
+                <li>
+                    <a href="https://www.canva.com" target="_blank" rel="noopener">Canva</a>
+                    Modelos de apresentação.
+                </li>
+            </ul>
+
+            <a class="voltar" href="#quadro">← VOLTAR ÀS FICHAS</a>
+
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+
+        <div class="footer-main">
+            <h2>GRÊMIO SÃO JUDAS</h2>
+            <p>Feito por estudantes, para estudantes.</p>
+        </div>
+
+        <div class="footer-bottom">
+            <span>Escola Sesc São Judas</span>
+            <span>Porto Alegre, RS</span>
+        </div>
+
     </footer>
 
 </body>

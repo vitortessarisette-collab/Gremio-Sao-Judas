@@ -8,17 +8,21 @@
 
     <title>Avisos | Grêmio São Judas</title>
 
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;600;700&family=Parisienne&display=swap" rel="stylesheet">
+
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/avisos.css">
+
     <script src="js/script.js" defer></script>
+    <script src="js/avisos.js" defer></script>
 </head>
 
-<body>
+<body class="avisos">
 
-    <!-- CABEÇALHO -->
-    <header>
-        <div class="logo">
-            <h2>GRÊMIO <span>SÃO JUDAS</span></h2>
-        </div>
+    <header class="site-header">
+        <a href="index.html" class="logo">
+            GRÊMIO <span>SÃO JUDAS</span>
+        </a>
 
         <nav>
             <a href="index.html">Início</a>
@@ -26,7 +30,7 @@
             <a href="sobre.html">Sobre nós</a>
 
             <button id="theme-toggle" class="theme-toggle">
-             ☾ Modo escuro
+                ☾ Modo escuro
             </button>
         </nav>
     </header>
@@ -34,133 +38,75 @@
 
     <main>
 
-        <!-- APRESENTAÇÃO -->
-        <section class="hero">
-            <div class="hero-content">
+        <section class="area-avisos">
 
-                <p class="tag">FIQUE POR DENTRO</p>
+            <div class="linha-editorial">
+                <div>
+                    <span class="numero-secao">01 / COMUNICADOS</span>
+                    <h2>Mural de avisos</h2>
+                </div>
 
-                <h1>O que está acontecendo?</h1>
-
-                <p>
-                    Acompanhe os comunicados, novidades, eventos
-                    e informações importantes do Grêmio Estudantil
-                    e da nossa comunidade escolar.
-                </p>
-
-            </div>
-        </section>
-
-
-        <!-- CATEGORIAS -->
-        <section class="portal">
-
-            <div class="section-title">
-                <p>MURAL DIGITAL</p>
-                <h2>Explore os comunicados</h2>
+                <span class="legenda-secao">O que está acontecendo?</span>
             </div>
 
-            <div class="portal-grid">
+            <div class="filtros">
 
-                <a href="#gremio" class="portal-card">
-                    <h3>Grêmio</h3>
-                    <p>Decisões, projetos e atividades da Diretoria.</p>
-                </a>
+                <span class="filtros-titulo">FILTRAR POR</span>
 
-                <a href="#eventos" class="portal-card">
-                    <h3>Eventos</h3>
-                    <p>Datas, inscrições e programações especiais.</p>
-                </a>
+                <button type="button" data-cat="todos" aria-pressed="true">
+                    Todos
+                </button>
 
-                <a href="#campanhas" class="portal-card">
-                    <h3>Campanhas</h3>
-                    <p>Mobilizações, arrecadações e iniciativas coletivas.</p>
-                </a>
+                <button type="button" data-cat="gremio" aria-pressed="false">
+                    Grêmio
+                </button>
 
-                <a href="#escola" class="portal-card">
-                    <h3>Escola</h3>
-                    <p>Informações e comunicados da comunidade escolar.</p>
-                </a>
+                <button type="button" data-cat="eventos" aria-pressed="false">
+                    Eventos
+                </button>
+
+                <button type="button" data-cat="campanhas" aria-pressed="false">
+                    Campanhas
+                </button>
+
+                <button type="button" data-cat="escola" aria-pressed="false">
+                    Escola
+                </button>
 
             </div>
 
-        </section>
+            <div class="cartazes" id="cartazes" aria-live="polite"></div>
 
-
-        <!-- GRÊMIO -->
-        <section id="gremio" class="about">
-
-            <p>01 / COMUNICADOS</p>
-
-            <h2>Notícias do grêmio</h2>
-
-            <p>
-                Espaço para divulgar reuniões, decisões,
-                projetos em andamento e novidades da Diretoria.
+            <p class="vazio" id="vazio" hidden>
+                Nenhum aviso nesta categoria por enquanto.
             </p>
 
         </section>
 
-
-        <!-- EVENTOS -->
-        <section id="eventos" class="about">
-
-            <p>02 / PROGRAMAÇÃO</p>
-
-            <h2>Eventos</h2>
+        <div class="nota-avisos">
+            <span class="nota-estrela">✳</span>
 
             <p>
-                Confira datas, horários, inscrições e informações
-                sobre atividades e eventos estudantis.
+                Informação boa é informação compartilhada.
+                <strong>Ajude a manter todo mundo por dentro!</strong>
             </p>
-
-        </section>
-
-
-        <!-- CAMPANHAS -->
-        <section id="campanhas" class="about">
-
-            <p>03 / PARTICIPE</p>
-
-            <h2>Campanhas e mobilizações</h2>
-
-            <p>
-                Acompanhe campanhas solidárias, ações coletivas
-                e iniciativas organizadas pelo grêmio.
-            </p>
-
-        </section>
-
-
-        <!-- ESCOLA -->
-        <section id="escola" class="about">
-
-            <p>04 / INFORMAÇÕES</p>
-
-            <h2>Comunicados da escola</h2>
-
-            <p>
-                Espaço para reunir informações importantes
-                e comunicados oficiais da comunidade escolar,
-                quando autorizados para divulgação.
-            </p>
-
-        </section>
+        </div>
 
     </main>
 
+    <footer class="site-footer">
 
-    <!-- RODAPÉ -->
-    <footer>
+        <div class="footer-main">
+            <h2>GRÊMIO SÃO JUDAS</h2>
+            <p>Feito por estudantes, para estudantes.</p>
+        </div>
 
-        <h3>GRÊMIO SÃO JUDAS</h3>
-
-        <p>Feito por estudantes, para estudantes.</p>
-
-        <p>Escola Sesc São Judas · Porto Alegre, RS</p>
+        <div class="footer-bottom">
+            <span>Escola Sesc São Judas</span>
+            <span>Porto Alegre, RS</span>
+        </div>
 
     </footer>
 
 </body>
-
 </html>

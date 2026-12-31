@@ -1,0 +1,413 @@
+
+body.achados {
+    --fundo: #F5F0E5;
+    --faixa: #EAE4D7;
+    --texto: #14264B;
+    --suave: #5D6878;
+    --azul: #14264B;
+    --ouro: #C5A15A;
+    --cartao: #FFFFFF;
+    --claro: #D8DFE8;
+
+    color: var(--texto);
+}
+
+body.achados.dark-mode {
+    --fundo: #101827;
+    --faixa: #19253A;
+    --texto: #F5F0E5;
+    --suave: #C0C9D6;
+    --azul: #1F335C;
+    --cartao: #1B2940;
+    --claro: #263C65;
+
+    color: var(--texto);
+}
+
+.barra {
+    background-color: #14264B;
+    color: #F5F0E5;
+    text-align: center;
+    padding: 9px;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+body.dark-mode .barra {
+    background-color: #0B1220;
+}
+
+.vitrine {
+    display: grid;
+    grid-template-columns: 1fr minmax(280px, 380px) 1fr;
+    gap: 30px;
+    align-items: end;
+
+    padding: 30px 5% 0;
+
+    background: linear-gradient(
+        160deg,
+        #263C65,
+        #14264B 55%,
+        #0F1D3A
+    );
+}
+
+.quadro {
+    align-self: center;
+    justify-self: center;
+
+    width: min(230px, 100%);
+    aspect-ratio: 3 / 4;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin-bottom: 30px;
+
+    background-color: #F5F0E5;
+    border: 2px solid var(--ouro);
+    outline: 8px solid #F5F0E5;
+
+    color: #14264B;
+}
+
+.quadro svg {
+    width: 55%;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2.5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.arco {
+    grid-column: 2;
+
+    background-color: #F5F0E5;
+    color: #14264B;
+
+    text-align: center;
+
+    border-radius: 190px 190px 0 0;
+
+    padding: 75px 24px 34px;
+}
+
+.achados .arco h1 {
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: 52px;
+    line-height: 1;
+    margin-top: 12px;
+}
+
+.cursiva {
+    font-family: "Parisienne", cursive;
+    font-weight: 400;
+    color: #D4B878;
+    display: block;
+}
+
+.arco .cursiva {
+    color: #A77E37;
+    font-size: 44px;
+    margin-bottom: 18px;
+}
+
+.botao-linha {
+    display: inline-block;
+
+    border: 1px solid #14264B;
+
+    padding: 11px 28px;
+
+    color: #14264B;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 3px;
+
+    transition: 0.3s;
+}
+
+.botao-linha:hover {
+    background-color: #14264B;
+    color: #F5F0E5;
+}
+
+.titulo-faixa {
+    background-color: var(--faixa);
+    color: var(--texto);
+
+    text-align: center;
+
+    padding: 35px 20px;
+    margin-top: 30px;
+
+    scroll-margin-top: 0;
+}
+
+.achados .titulo-faixa h2 {
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: 42px;
+    font-weight: 500;
+    margin-top: 8px;
+}
+
+.busca {
+    width: min(520px, 100%);
+
+    margin-top: 20px;
+    padding: 14px 20px;
+
+    font: 15px "DM Sans", sans-serif;
+
+    border: 1px solid var(--ouro);
+    background-color: var(--cartao);
+    color: var(--texto);
+
+    outline: none;
+}
+
+.busca:focus {
+    border-color: #14264B;
+    box-shadow: 0 0 0 3px rgba(197, 161, 90, 0.2);
+}
+
+.filtros {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+
+    gap: 8px;
+    margin-top: 16px;
+}
+
+.filtros button {
+    padding: 9px 16px;
+
+    border: 1px solid var(--ouro);
+    border-radius: 30px;
+
+    background-color: transparent;
+    color: var(--texto);
+
+    font: 600 12px "DM Sans", sans-serif;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.filtros button:hover {
+    background-color: var(--ouro);
+    color: #14264B;
+}
+
+.filtros button[aria-pressed="true"] {
+    background-color: var(--ouro);
+    color: #14264B;
+}
+
+.contagem {
+    margin-top: 16px;
+    font-size: 12px;
+    color: var(--suave);
+}
+
+.objetos {
+    display: grid;
+
+    grid-template-columns: repeat(
+        auto-fill,
+        minmax(220px, 1fr)
+    );
+
+    gap: 30px 20px;
+
+    padding: 40px 8%;
+}
+
+.objeto {
+    text-align: center;
+    color: var(--texto);
+}
+
+.objeto .foto {
+    aspect-ratio: 4 / 5;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: var(--faixa);
+
+    font-size: 72px;
+    overflow: hidden;
+
+    border: 1px solid rgba(197, 161, 90, 0.5);
+}
+
+.objeto .foto img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.objeto h3 {
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: 22px;
+    margin: 14px 0 6px;
+}
+
+.objeto p {
+    font-size: 12px;
+    line-height: 1.7;
+    color: var(--suave);
+}
+
+.vazio {
+    text-align: center;
+    padding: 30px 20px;
+    color: var(--suave);
+}
+
+.onda {
+    display: block;
+
+    width: 100%;
+    height: 40px;
+
+    margin-top: 60px;
+    margin-bottom: -1px;
+
+    fill: var(--azul);
+}
+
+.passos {
+    background-color: var(--azul);
+    color: #F5F0E5;
+
+    text-align: center;
+
+    padding: 35px 8% 70px;
+}
+
+.achados .passos h2 {
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: 50px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.passos .cursiva {
+    font-size: 40px;
+}
+
+.passos ol {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 20px;
+
+    max-width: 850px;
+    margin: 35px auto 0;
+
+    list-style: none;
+}
+
+.passos li {
+    border: 1px solid rgba(197, 161, 90, 0.55);
+
+    padding: 24px 18px;
+
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.passos li strong {
+    display: block;
+
+    color: #D4B878;
+
+    letter-spacing: 2px;
+    text-transform: uppercase;
+
+    margin-bottom: 6px;
+}
+
+body.dark-mode .arco {
+    background-color: #E9E2D3;
+}
+
+body.dark-mode .quadro {
+    background-color: #E9E2D3;
+}
+
+body.dark-mode .titulo-faixa {
+    background-color: var(--faixa);
+}
+
+body.dark-mode .busca {
+    border-color: #C5A15A;
+}
+
+body.dark-mode .objeto .foto {
+    background-color: var(--faixa);
+}
+
+body.dark-mode .passos {
+    background-color: #0B1220;
+}
+
+@media (max-width: 800px) {
+
+    .vitrine {
+        grid-template-columns: 1fr;
+        padding-top: 25px;
+    }
+
+    .quadro {
+        display: none;
+    }
+
+    .arco {
+        grid-column: 1;
+        justify-self: center;
+
+        width: 100%;
+        max-width: 380px;
+
+        padding-top: 55px;
+    }
+
+    .passos ol {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media (max-width: 520px) {
+
+    .objetos {
+        grid-template-columns: 1fr 1fr;
+        gap: 22px 12px;
+        padding: 25px 5%;
+    }
+
+    .objeto .foto {
+        font-size: 52px;
+    }
+
+    .achados .arco h1 {
+        font-size: 45px;
+    }
+
+    .arco .cursiva {
+        font-size: 37px;
+    }
+
+    .achados .titulo-faixa h2 {
+        font-size: 34px;
+    }
+
+}
